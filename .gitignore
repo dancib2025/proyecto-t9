@@ -1,0 +1,46 @@
+# 🧱 Maven build
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+.mvn/wrapper/maven-wrapper.zip
+
+# 📦 IDE: NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+.netbeans/
+*.orig
+
+# 🧹 Logs y temporales
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# 🧪 IDE: general
+*.iml
+*.ipr
+*.iws
+.idea/
+*.class
+*.DS_Store
+
+# 📁 OS-specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# 🔐 Credentials or secrets
+.env
+*.key
+*.pem
+*.crt
+
+# 📄 Misc
+*.war
+*.ear
+*.jar
